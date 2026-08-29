@@ -19,12 +19,12 @@ A modern cross-platform café ordering and administrative management system buil
 ## 📱 Mobile Application Preview
 
 <p align="center">
-  <img src="screenshots/1.jpg" width="22%" />
-  <img src="screenshots/2.jpg" width="22%" />
+  <img src="screenshots/1.png" width="22%" />
+  <img src="screenshots/2.png" width="22%" />
   <img src="screenshots/3.png" width="22%" />
   <img src="screenshots/4.png" width="22%" />
-  <img src="screenshots/6.jpg" width="22%" />
-  <img src="screenshots/7.jpg" width="22%" />
+  <img src="screenshots/6.png" width="22%" />
+  <img src="screenshots/7.png" width="22%" />
 </p>
 
 <p align="center">
@@ -38,7 +38,7 @@ A modern cross-platform café ordering and administrative management system buil
 ## 🖥️ Admin Dashboard
 
 <p align="center">
-  <img src="screenshots/admin.1png" width="70%" />
+  <img src="screenshots/admin1.png" width="70%" />
   <img src="screenshots/admin2.png" width="70%" />
 </p>
 
@@ -57,4 +57,4 @@ A modern cross-platform café ordering and administrative management system buil
 **Sameer Akram Riad**  
 Flutter & Mobile Systems Developer  
 - **Email:** sameerakram004@gmail.com  
-- **LinkedIn:** [Sameer Akram](https://linkedin.com/in/your-profile)
+- **LinkedIn:** [Sameer Akram](https://www.linkedin.com/in/sameer-akram-3b52953b7/)
