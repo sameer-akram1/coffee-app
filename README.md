@@ -47,7 +47,7 @@ A modern cross-platform café ordering and administrative management system buil
 ## 🛠️ Architecture & Tech Stack
 
 - **Framework:** Flutter (Mobile & Desktop)
-- **Backend & Realtime:** Supabase (Auth, Realtime Engine, PostgreSQL)
+- **Backend & Realtime:** MySql & PHP 
 - **State Management:** GetX / Provider Architecture
 - **UI/UX Engineering:** Custom Animated Widgets, Canvas Drawing, Responsive Layouts
 
